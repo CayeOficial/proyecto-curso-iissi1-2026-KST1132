@@ -1,0 +1,405 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent; color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="832px" height="352px" viewBox="0 0 832 352" id="ge-svg-ca4Vrdcdm6FazR9r6oAY" content="&lt;mxfile&gt;&lt;diagram name=&quot;Página-1&quot; id=&quot;hy22o4ohS3p8mPdkQoRY&quot;&gt;7Vpbc9o6EP41PIaxjYHyCIS06dA2p4SctC9nhC1sJbLkyjKX/PquZBnbQDiQg6eTM8wwYH3a1WX329XFNFrDaPVRoDj8wn1MG47lrxqt64bj2N1OF34Uss6QdquXAYEgvhEqgAl5wQa0DJoSHycVQck5lSSugh5nDHuygiEh+LIqNue02muMArwDTDxEd9G/iS/DDP3gdAv8EyZBmPdsd8z8IpQLm5kkIfL5sgS1Ro3WUHAus6doNcRUGS+3S6Z380rtZmACM3mMwq9oenv16Hb+chIR/Pw8XXdG3pVtmsH+jhmKdg2U8FR4+FBjRk6uc+upZiemyIUMecAZoqMCHQieMh+rIVpQKmTGnMcA2gA+YSnXhhkolRygUEbU1OIVkY9Kvdk2pR+lmuuVaVkX1qbg4zlKqRyjGaYD5D0HehRDTrkAiYwSg42LgNuYR1iKNUxOYIokWVSNhQzJgo3cRvWOEzCjY5mAcG03UzHh4HStahMSiQBLo1V4Ex5Kwygg7eMT/N22/jf+Lnm78P1+f8PMxLpEElX8Ua4r1HTpJJ54qVjoCdl5ofCTxnyUhBsBVbhDUmLBFKLsB18Z2yC1ae8fMLnb/o+0rBDqVPYc4ErBgWRJIoqYMs2cM5nTQdnTCwn1x2jNU6WdSDBpXhqEXJAXkEe5o6FaSEODllWRmChN06bACcjc5UOyt6AvaFURHKNE5qPhlKI4ITM9PqUYgfkJG3ApeWSEliGReBIjHQhLWOOqbMxmv0A0zSMA0D5AI+ZBY5DxjQQWEq9KJtt1YVhaRjomTJfFkuO4BjOtOL1qJrE7Vk1ed3a9fmQ6gClL7UnBn3EeNoxn3CCUbkGIkkBFBcVzpaZsRmAl7hs4Ir6vc0gC7iAsGGuxa7dAvhsLKoiD+pzqBTcERQwtDGKVVrV52gP4gMGGKiO0YaxDKNtFGT5KXMghZzB8RPTMMZBniRWBII9JJNFsQ+1TecJ4NBNgkyimGFIcrN0KhhF1fqVqRzDoU/yEmC9U3UckPIKKujdxqnWAU+uqyPkTxx4OXTJHlRGxyRx3gq9hJ/u2xNE7PXHsbEHO5/XWsZnDuaSOU1PHnpSRdZh6HmkMW41Bi0HtDdIZxFfyQ5zK95xFXPfCpxr4BK3ofYrh0z2J+UhDzf7w/vbhW108qW3DYneOWW0MI0qW2We4UwnjQY9YHKJM9QS04w1KfCwgSq2UncvwvU5lAdg5g9YXsNafWvbdd7PsQz6majo+WcBjkCXmDoqUHt0tYZZGG6QqnZeM1k2pxSKm38Qpew+pNueNVR7N1eiu7zzi7jmGHqTfZRk4hojnTfYb9xs6uLWx4djj6YUNp7Dhrj+d9K9ro0NtZw732DPHhQ6n0OHm9mt/fPuzRkbYVm2UaP+pXcg7unxwarp86FV3CVfdqtdrTAR7DgEH6XFJBGe/fJiKGWLkBZWxey4EjjgljCc13EX0qvyq72jTvdDrPd9FbPHkHIeV+/vuarq4bY/Zwz/o8VNEHj67R74yC1GMtcMl/nejzTZvIr+lEuIoXwZ8JJ6/KY9L/f6yabV3KaDfNVaJUnr9+NqxtDTWPGAVh68MM9XCYchZjujs6Pm9+bVpfdh/LN1/9tXQTGwjB1SPGN9TmkgyX+8d4pRVVj4rgfhTPkuxvjaVmGFhLmTK7/WsWBDmkRhRTRzoysDI3N+o7zn2QvXrIx81VUpUjUQkifhWY6zcZQBxQDhDqttI5c6+neS3uOnWaJEnyWJzxxvBFkZ3n5AoBQtpXYYVgpUiRaZ/9fvEBYwZaXjGBaLN14z9lkuD7p5NX/fwdsA+PQyhWPyHJvubRPFPpNboNw==&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-ca4Vrdcdm6FazR9r6oAY { --ge-adaptive-bg: light-dark(#ffffff, var(--ge-dark-color, #121212)); --ge-adaptive-fg: light-dark(#000000, var(--ge-light-color, #ffffff)); } }
+    </style>
+    <defs/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-11">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 484 210 L 484 253.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 484 258.88 L 480.5 251.88 L 484 253.63 L 487.5 251.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-50">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 364 180 Q 145 180 145 253.63" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="12 12" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 145 258.88 L 141.5 251.88 L 145 253.63 L 148.5 251.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 364 180 L 364 150 L 604 150 L 604 180" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 364 180 L 364 210 L 604 210 L 604 180" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 364 180 L 604 180" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 238px; height: 1px; padding-top: 165px; margin-left: 365px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                e1: Encargado
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="484" y="169" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    e1: Encargado
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-2">
+                        <g>
+                            <rect x="364" y="180" width="240" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 230px; height: 1px; padding-top: 195px; margin-left: 370px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    nombreCompleto = "Alejandro Garcia"
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="370" y="199" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        nombreCompleto = "Alejandro Garcia"
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-12">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 364 290 L 364 260 L 604 260 L 604 290" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 364 290 L 364 350 L 604 350 L 604 290" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 364 290 L 604 290" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 238px; height: 1px; padding-top: 275px; margin-left: 365px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                p1: Proyecto
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="484" y="279" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    p1: Proyecto
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-13">
+                        <g>
+                            <rect x="364" y="290" width="240" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 230px; height: 1px; padding-top: 305px; margin-left: 370px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    nombre = "Construcción Faro de Ceuta"
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="370" y="309" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        nombre = "Construcción Faro de Ceuta"
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-44">
+                        <g>
+                            <rect x="364" y="320" width="240" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 230px; height: 1px; padding-top: 335px; margin-left: 370px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    estado = TipoEstado.ACTIVO
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="370" y="339" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        estado = TipoEstado.ACTIVO
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-16">
+                    <g>
+                        <rect x="484" y="220" width="96" height="30" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 94px; height: 1px; padding-top: 235px; margin-left: 485px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                lidera un
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="532" y="239" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    lidera un
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-40">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 670 190 L 670 150 L 830 150 L 830 190" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 670 190 L 670 280 L 830 280 L 830 190" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 670 190 L 830 190" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 158px; height: 1px; padding-top: 170px; margin-left: 671px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div>
+                                                    &lt;&lt;enum&gt;&gt;
+                                                </div>
+                                                TipoEstado
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="750" y="174" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;enum&gt;&gt;TipoEstado
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-41">
+                        <g>
+                            <rect x="670" y="190" width="160" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 150px; height: 1px; padding-top: 205px; margin-left: 676px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    ACTIVO
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="676" y="209" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        ACTIVO
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-42">
+                        <g>
+                            <rect x="670" y="220" width="160" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 150px; height: 1px; padding-top: 235px; margin-left: 676px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    PAUSADO
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="676" y="239" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        PAUSADO
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-43">
+                        <g>
+                            <rect x="670" y="250" width="160" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 150px; height: 1px; padding-top: 265px; margin-left: 676px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    FINALIZADO
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="676" y="269" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        FINALIZADO
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-45">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 0 290 L 0 260 L 290 260 L 290 290" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 0 290 L 0 350 L 290 350 L 290 290" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 0 290 L 290 290" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 288px; height: 1px; padding-top: 275px; margin-left: 1px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                p2: Proyecto
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="145" y="279" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    p2: Proyecto
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-46">
+                        <g>
+                            <rect x="0" y="290" width="290" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 280px; height: 1px; padding-top: 305px; margin-left: 6px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    nombre = "Construcción Urbanización Torremolinos"
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="6" y="309" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        nombre = "Construcción Urbanización Torremolinos"
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="qmUI-X46Q2srgZJUy6Ec-47">
+                        <g>
+                            <rect x="0" y="320" width="290" height="30" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 280px; height: 1px; padding-top: 335px; margin-left: 6px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 26px; overflow: hidden; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    estado = TipoEstado.ACTIVO
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="6" y="339" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        estado = TipoEstado.ACTIVO
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="TT7xUvI5LnV_aXHmiVJ4-1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 0 0 L 140 0 L 170 30 L 170 170 L 0 170 L 0 0 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 140 0 L 140 30 L 170 30 Z" fill-opacity="0.05" fill="#000000" stroke="none" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+                        <path d="M 140 0 L 140 30 L 170 30" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 144px; height: 1px; padding-top: 85px; margin-left: 13px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="text-align: left;">
+                                                    R.N.08
+                                                </div>
+                                                <div>
+                                                    <br/>
+                                                </div>
+                                                <div style="text-align: justify;">
+                                                    Un Proyecto solo puede tener un Encargado principal asignado para una fecha dada. Un mismo Encargado no puede gestionar más de un Proyecto activo de manera simultánea en la misma jornada laboral.
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="85" y="19" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="85" y="19">
+                                        R.N.08
+                                    </tspan>
+                                    <tspan x="85" y="33"></tspan>
+                                    <tspan x="85" y="47">
+                                        Un Proyecto solo puede
+                                    </tspan>
+                                    <tspan x="85" y="61">
+                                        tener un Encargado
+                                    </tspan>
+                                    <tspan x="85" y="75">
+                                        principal asignado para
+                                    </tspan>
+                                    <tspan x="85" y="89">
+                                        una fecha dada. Un mismo
+                                    </tspan>
+                                    <tspan x="85" y="103">
+                                        Encargado no puede
+                                    </tspan>
+                                    <tspan x="85" y="117">
+                                        gestionar más de un
+                                    </tspan>
+                                    <tspan x="85" y="131">
+                                        Proyecto activo de manera
+                                    </tspan>
+                                    <tspan x="85" y="145">
+                                        simultánea en la misma
+                                    </tspan>
+                                    <tspan x="85" y="159">
+                                        jornada laboral.
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

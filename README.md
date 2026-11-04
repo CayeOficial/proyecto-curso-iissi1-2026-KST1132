@@ -282,25 +282,95 @@ Como en el sistema se guardan datos sensibles (DNI, número de seguridad social)
 
 ### 5.1. Diagramas de clases UML
 
-- con restricciones.
-
-### 5.2. Escenarios de prueba
+![Diagrama](UML.svg)
+### 5.2. Escenarios de prueba 
 
 - con descripción textual y diagrama de objetos UML.
 
+Para validar el modelo, se definen los siguientes escenarios de instanciación con sus respectivos diagramas y objetivos.
+
+#### Escenario de prueba EP-01: Registro hora de entrada.
+
+**Objetivo:** Comprobar que un trabajador asignado al proyecto puede registrar correctamente su hora de entrada estando dentro del rango geográfico permitido y dentro de su turno de trabajo.
+
+**Descripcion textual:** El trabajador Alejandro García, asignado a un equipo (con matrícula `6767HYN`) dentro del proyecto activo "Rehabilitación Centro", registra su hora de llegada (07:15) en su turno de mañana (07:00 - 15:00) estando ubicado a 50 metros de la obra. El sistema valida la ubicación y genera el correspondiente detalle de parte vinculado al parte de trabajo del día actual (6/7/2026).
+
+- `t1:Trabajador` (nombreCompleto="Alejandro García") vinculado (pertenece a) con `e1:Equipo` 
+- `p1:Proyecto` (nombre="Rehabilitación Centro", ubicacion="Calle Susona")
+- `e1:Equipo` (matriculaVehiculo="6767HYN) vinculado (trabaja en) con `p1:Proyecto`
+- `P1:Parte` (fecha=6/7/2026) vinculado (pertenece a) con `p1:Proyecto`
+- `dp1:Detalle de Parte` (turno=TipoTurno.MAÑANA, horaEntrada="7:15") vinculado (pertence a) con `P1:Parte` y `t1:Trabajador`
+
+![EP-01 Imagen](images/EP-01.drawio.svg)
+
+
+#### Escenario de prueba EP-02: Asignación de un encargado a un proyecto
+
+**Objetivo:** Validar que el sistema impide que un mismo encargado gestione simultáneamente más de un proyecto activo.
+
+**Descripcion textual:** Se intenta asignar al *encargado* (Jose Antonio Primo de Rivera) como líder del proyecto *Construcción Urbanización Torremolinos* cuyo estado es activo para la fecha 10/11/2026, cuando dicho encargado ya figura comno líder activo asignado al proyecto *Construcción Faro de Ceuta* (tipoEstado.ACTIVO).
+
+- `e1:Encargado` (nombreCompleto="Jose Antonio Primo de Rivera")
+- `p1:Proyecto` (nombre="Construcción Urbanización Torremolinos", estado=tipoEstado.ACTIVO)
+- `p2:Proyecto` (nombre="Construcción Faro de Ceuta", estado=tipoEstado.ACTIVO)
+- `R.N.08` Se aplica regla de negocio
+
+![EP-02 Imagen](images/EP-02.drawio.svg)
+
 ## 6. Matrices de trazabilidad
+### 6.1. Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos de información
 
-- Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos.
+|                          | RI-1       | RI-2       | RI-3       | RI-4       | RI-5        | RI-6       | RI-7       | 
+|:-------------------------|:-----------|:-----------|:-----------|:-----------| :-----------|:-----------|:-----------|
+|Usuario                   |X           |            |            |            |             |            |            |
+|Trabajador                |X           |X           |            |X           |X            |            |X           |
+|Encargado                 |X           |            |X           |X           |             |            |            |
+|Administrador             |X           |X           |X           |            |X            |X           |            |
+|Equipo                    |            |X           |X           |            |             |            |            |
+|AsociaciónTrabajadorEquipo|            |X           |            |            |             |            |            |
+|Parte                     |            |            |X           |X           |X            |            |X           |
+|Proyecto                  |            |            |X           |X           |X            |            |            |
+|Incidencia                |            |            |            |X           |X            |            |            |
+|DetalleDeParte            |            |            |            |            |X            |X           |X           |
+|Auditoría                 |            |            |            |            |             |X           |            |
 
-|       | EntidadX   | AsociaciónX  | RestricciónX  | Entidad2 ...   | 
-|:------|:-----------|:-----------|:-----------|:-----------|
-| RI-1  | X          | X          | X          | X          |
-| RI-2  |            | X          |            | X          |
-| RF-1  |            | X          |            | X          |
-| RF-2  | X          |            | X          | X          |
-| RN-1  |            | X          |            |            |
-| RN-2  | X          | X          | X          |            |
-| ...   |            |            |            |            |
+### 6.2. Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos funcionales
+
+|                          | RF-1       | RF-2       | RF-3       | RF-4       | RF-5        | RF-6       | RF-7       | RF-8       | RF-9       | RF-10      | 
+|:-------------------------|:-----------|:-----------|:-----------|:-----------|:------------|:-----------|:-----------|:-----------|:-----------|:-----------|
+|Usuario (*)               |            |            |            |            |             |            |            |            |            |            |
+|Trabajador                |            |X           |X           |X           |X            |            |            |            |X           |            |
+|Encargado                 |X           |            |            |X           |             |X           |            |X           |            |X           |
+|Administrador             |            |X           |            |X           |X            |            |X           |X           |            |            |
+|Equipo                    |            |            |            |            |             |            |            |X           |            |            |
+|AsociaciónTrabajadorEquipo|            |            |            |            |             |            |            |X           |            |            |
+|Parte                     |X           |X           |X           |            |             |X           |X           |            |            |            |
+|Proyecto                  |X           |X           |            |            |             |X           |X           |            |            |X           |
+|Incidencia                |            |            |            |            |             |X           |            |            |            |            |
+|DetalleDeParte            |            |X           |X           |X           |             |            |X           |            |X           |            |
+|Auditoría                 |            |            |            |            |             |            |            |            |            |            |
+
+\* Usuario es una clase abstracta de la que heredan Trabajador, Encargado y Administrador.
+
+### 6.3. Matriz de trazabilidad entre los elementos del modelo conceptual y las reglas de negocio
+
+|                          | RN-1       | RN-2       | RN-3       | RN-4       | RN-5        | RN-6       | RN-7       | RN-8       | 
+|:-------------------------|:-----------|:-----------|:-----------|:-----------| :-----------|:-----------|:-----------|:-----------|
+|Usuario                   |            |            |            |            |             |            |            |            |
+|Trabajador                |X           |X           |X           |X           |X            |            |X           |            |
+|Encargado                 |            |X           |            |            |X            |X           |            |X           |
+|Administrador             |            |X           |            |            |             |            |            |            |
+|Equipo                    |            |            |            |            |             |            |            |            |
+|AsociaciónTrabajadorEquipo|            |            |            |            |             |            |            |            |
+|Parte                     |            |            |            |            |             |X           |            |            |
+|Proyecto                  |            |            |X           |X           |             |            |X           |X           |
+|Incidencia                |            |            |            |            |             |X           |            |            |
+|DetalleDeParte            |X           |X           |X           |            |X            |            |            |            |
+|Auditoría                 |            |X           |            |            |             |            |            |            |
+
+
+
+
 
 -- fin entregable 2 --
 
