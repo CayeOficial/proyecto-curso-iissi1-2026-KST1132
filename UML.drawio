@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="zloSKj7v8hW3CowBpp7M" name="Página-1">
-        <mxGraphModel dx="2745" dy="1512" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2670" dy="1453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -77,10 +77,10 @@
                     <mxGeometry height="30" width="60" x="-20" y="510" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
-                    <mxGeometry height="30" width="60" x="-100" y="470" as="geometry"/>
+                    <mxGeometry height="30" width="60" x="-90" y="465" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
-                    <mxGeometry height="30" width="60" x="-80" y="610" as="geometry"/>
+                    <mxGeometry height="30" width="60" x="-90" y="610" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-16" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;br&gt;AsociaciónTrabajadorEquipo" vertex="1">
                     <mxGeometry height="60" width="180" x="-310" y="495" as="geometry"/>
@@ -160,7 +160,7 @@
                         <mxPoint x="-280" y="910" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="KhEs2STjmKOhzSE4VA-o-41" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;/div&gt;Incidencia" vertex="1">
+                <mxCell id="KhEs2STjmKOhzSE4VA-o-41" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="&lt;div&gt;&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;/div&gt;Incidencia" vertex="1">
                     <mxGeometry height="100" width="160" x="-120" y="890" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-42" parent="KhEs2STjmKOhzSE4VA-o-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="fecha" vertex="1">
@@ -219,7 +219,7 @@
                     <mxGeometry height="30" width="60" x="20" y="320" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
-                    <mxGeometry height="30" width="60" x="-570" y="1020" as="geometry"/>
+                    <mxGeometry height="30" width="60" x="-570" y="990" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="esRegistradoEn" vertex="1">
                     <mxGeometry height="30" width="60" x="200" y="320" as="geometry"/>
@@ -242,14 +242,14 @@
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-66" parent="KhEs2STjmKOhzSE4VA-o-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="horaSalida" vertex="1">
                     <mxGeometry height="30" width="160" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="KhEs2STjmKOhzSE4VA-o-65" parent="KhEs2STjmKOhzSE4VA-o-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="actividadesRealizadas" vertex="1">
+                <mxCell id="KhEs2STjmKOhzSE4VA-o-65" parent="KhEs2STjmKOhzSE4VA-o-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="actividadesRealizadas [0..1]" vertex="1">
                     <mxGeometry height="30" width="160" y="130" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-64" parent="KhEs2STjmKOhzSE4VA-o-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="notas" vertex="1">
                     <mxGeometry height="30" width="160" y="160" as="geometry"/>
                 </mxCell>
                 <mxCell id="E85IWpRlyzTtdNpdGG6e-15" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;enum&amp;gt;&amp;gt;&lt;/div&gt;TipoPago" vertex="1">
-                    <mxGeometry height="130" width="160" x="640" y="80" as="geometry"/>
+                    <mxGeometry height="130" width="160" x="-820" y="1160" as="geometry"/>
                 </mxCell>
                 <mxCell id="E85IWpRlyzTtdNpdGG6e-16" parent="E85IWpRlyzTtdNpdGG6e-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="ADMINISTRACION" vertex="1">
                     <mxGeometry height="30" width="160" y="40" as="geometry"/>
@@ -261,7 +261,7 @@
                     <mxGeometry height="30" width="160" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-68" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;enum&amp;gt;&amp;gt;&lt;/div&gt;TipoEstado" vertex="1">
-                    <mxGeometry height="130" width="160" x="640" y="240" as="geometry"/>
+                    <mxGeometry height="130" width="160" x="-580" y="1160" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-69" parent="KhEs2STjmKOhzSE4VA-o-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="ACTIVO" vertex="1">
                     <mxGeometry height="30" width="160" y="40" as="geometry"/>
@@ -273,13 +273,116 @@
                     <mxGeometry height="30" width="160" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-72" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;enum&amp;gt;&amp;gt;&lt;/div&gt;TipoTurno" vertex="1">
-                    <mxGeometry height="100" width="160" x="640" y="400" as="geometry"/>
+                    <mxGeometry height="100" width="160" x="-320" y="1160" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-73" parent="KhEs2STjmKOhzSE4VA-o-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="MAÑANA" vertex="1">
                     <mxGeometry height="30" width="160" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-74" parent="KhEs2STjmKOhzSE4VA-o-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="TARDE" vertex="1">
                     <mxGeometry height="30" width="160" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="E85IWpRlyzTtdNpdGG6e-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="asociadaA" vertex="1">
+                    <mxGeometry height="30" width="60" x="-290" y="910" as="geometry"/>
+                </mxCell>
+                <mxCell id="E85IWpRlyzTtdNpdGG6e-21" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;rotation=-180;labelBackgroundColor=none;" value="" vertex="1">
+                    <mxGeometry height="10" width="20" x="-330" y="920" as="geometry"/>
+                </mxCell>
+                <mxCell id="KhEs2STjmKOhzSE4VA-o-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="lidera" vertex="1">
+                    <mxGeometry height="30" width="60" x="-473" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-9" edge="1" parent="1" source="KhEs2STjmKOhzSE4VA-o-60" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="LA20OujGT3-UukmQwTYC-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="perteneceA" vertex="1">
+                    <mxGeometry height="30" width="60" x="500" y="805" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="{Completa, disjunta}" vertex="1">
+                    <mxGeometry height="30" width="200" x="-270" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-2" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;/div&gt;RegistroAuditoria" vertex="1">
+                    <mxGeometry height="220" width="160" x="400" y="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-3" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="fechaEjecucion" vertex="1">
+                    <mxGeometry height="30" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-4" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="horaEjecucion" vertex="1">
+                    <mxGeometry height="30" width="160" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-5" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="claveModificada" vertex="1">
+                    <mxGeometry height="30" width="160" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-6" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="valorAntiguo" vertex="1">
+                    <mxGeometry height="30" width="160" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-7" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="valorNuevo" vertex="1">
+                    <mxGeometry height="30" width="160" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-8" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="motivoCambio" vertex="1">
+                    <mxGeometry height="30" width="160" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="perteneceA" vertex="1">
+                    <mxGeometry height="30" width="60" x="-510" y="840" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1" vertex="1">
+                    <mxGeometry height="30" width="60" x="430" y="775" as="geometry"/>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1" vertex="1">
+                    <mxGeometry height="30" width="60" x="-570" y="805" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
+                    <mxGeometry height="30" width="60" x="430" y="840" as="geometry"/>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
+                    <mxGeometry height="30" width="60" x="-570" y="880" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-19" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: left;&quot;&gt;R.N.01&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Cada Trabajador tiene asignado un turno (Mañana 7:00 - 15:00 o Tarde 17:00 - 22:00) y no puede registrar una hora de llegada anterior a la del inicio del turno, pero sí posterior a la de fin de turno.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="170" width="170" x="680" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-24" edge="1" parent="1" source="KhEs2STjmKOhzSE4VA-o-60" style="endArrow=none;dashed=1;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="LA20OujGT3-UukmQwTYC-19" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="560" y="679.5" as="sourcePoint"/>
+                        <mxPoint x="680" y="679.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-25" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;R.N.02.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Al modificar un detalle de parte se creará un registro de auditoría&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="110" width="170" x="680" y="940" as="geometry"/>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-7" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;R.N.04&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Los Trabajadores solo pueden registrar una jornada en un día concreto. No pueden estar en dos Proyectos distintos en el mismo día.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="130" width="170" x="395" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-33" edge="1" parent="1" source="K_Ls31R2eVMVjV3CNJkg-8" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0;entryDx=0;entryDy=0;dashed=1;endArrow=none;endFill=0;" target="KhEs2STjmKOhzSE4VA-o-60">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-8" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;R.N.05&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Los Encargados deben rellenar el atributo &quot;actividades&quot; solo de aquellos usuarios que tienen pago Por Producción y de ningún otro.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="150" width="170" x="680" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-27" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="560" y="1000" as="sourcePoint"/>
+                        <mxPoint x="680" y="1000" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-11" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;R.N.07&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Un Trabajador solo puede registrar su jornada en un Proyecto si previamente ha sido asignado de manera activa a dicho Proyecto por parte del Administrador o Personal de Oficina para la fecha correspondiente.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="200" width="170" x="40" y="1160" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-28" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="K_Ls31R2eVMVjV3CNJkg-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="280" y="415" as="sourcePoint"/>
+                        <mxPoint x="330" y="495" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K_Ls31R2eVMVjV3CNJkg-12" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;R.N.08&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Un Proyecto solo puede tener un Encargado principal asignado para una fecha dada. Un mismo Encargado no puede gestionar más de un Proyecto activo de manera simultánea en la misma jornada laboral.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="220" width="160" x="-827" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-31" edge="1" parent="1" source="K_Ls31R2eVMVjV3CNJkg-11" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="125.42857142857156" y="1060" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="LA20OujGT3-UukmQwTYC-32" edge="1" parent="1" source="K_Ls31R2eVMVjV3CNJkg-12" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=15;exitPerimeter=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-520" y="564.6470588235293" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>
