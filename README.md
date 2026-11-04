@@ -168,7 +168,7 @@ Como Encargado, quiero poder consultar la información del proyecto que tengo as
 
 ##### R.I.01. Información de usuarios
 
-Como Administrador quiero que existan usuarios en el sistema de un tipo determinado (Administrador, Encargado o Trabajador) para dar acceso al sistema al personal de la empresa. Estos deben contener el nombre completo, un email y una contraseña; y el DNI. Asimismo, el Trabajador debe tener atributos adicionales: número de seguridad social y especialidad. Los Encargados deben tener además almacenado su teléfono corporativo. El Personal de Oficina no tiene ningún atributo propio.
+Como Administrador quiero que existan usuarios en el sistema de un tipo determinado (Administrador, Encargado o Trabajador) para dar acceso al sistema al personal de la empresa. Estos deben contener el nombre completo, un email y una contraseña; y el DNI. Asimismo, el Trabajador debe tener atributos adicionales: número de seguridad social, especialidad y un tipo de pago, el cual podrá ser **Por producción**,**Por administración** o **Por jornada**. Los Encargados deben tener además almacenado su teléfono corporativo. El administrador, por último, contará con un departamento específico al que pertenecerá dentro de la oficina.
 
 
 ##### R.I.02. Información de equipos
@@ -182,7 +182,7 @@ Como Administrador, quiero que existan **Proyectos** que sean las obras que llev
 
 ##### R.I.04. Información de incidencias
 
-Como Encargado, quiero que existan **Incidencias** en caso de que ocurra algo inesperado que influya en el normal desarrollo del **Proyecto**. La **Incidencia** tiene una descripción y la hora a la que ocurrió. Las **Incidencias** van relacionadas con el **Parte de trabajo** del día en el que haya ocurrido la **Incidencia**. Además, si hay algún Trabajador involucrado en la **Incidencia** me gustaría poder relacionarlo con la **Incidencia**.
+Como Encargado, quiero que existan **Incidencias** en caso de que ocurra algo inesperado que influya en el normal desarrollo del **Proyecto**. La **Incidencia** tiene una descripción y la hora exacta a la que ocurrió n(la fecha es obtenida del parte al que pertenece). Las **Incidencias** van relacionadas con el **Parte de trabajo** del día en el que haya ocurrido la **Incidencia**. Además, si hay algún Trabajador involucrado en la **Incidencia** me gustaría poder relacionarlo con la **Incidencia**.
 
 
 ##### R.I.05. Información de partes
@@ -207,8 +207,8 @@ Cada Trabajador tiene asignado un turno (Mañana 7:00 - 15:00 o Tarde 17:00 - 22
 - Como Trabajador, no debo poder registrar una hora de llegada anterior a la de inicio de mi turno.
 - Como Trabajador, debo poder registrar una hora de llegada igual o posterior a la de inicio de mi turno.
 
-##### R.N.02. Modificación de los datos
-La hora de entrada y salida no puede ser modificada ni por el Encargado ni por el Trabajador. En caso de error, se debe avisar al Encargado para que contacte con el Personal de Oficina, quienes sí pueden modificar estos campos.
+##### R.N.02. Modificación de los datos 
+La hora de entrada y salida no puede ser modificada ni por el Encargado ni por el Trabajador. En caso de error, se debe avisar al Encargado para que contacte con el Personal de Oficina, quienes sí pueden modificar estos campos. Se creará un registro de auditoría correspondiente para guardar el valor anterior modificado.
 
 **Prueba de aceptación**
 - Como Trabajador, accedo a los **Detalles de parte** asociados a mí pero una vez se inserta la hora de llegada, me salta un error al intentar modificarla.
