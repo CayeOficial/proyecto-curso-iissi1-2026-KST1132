@@ -182,7 +182,7 @@ Como Administrador, quiero que existan **Proyectos** que sean las obras que llev
 
 ##### R.I.04. Información de incidencias
 
-Como Encargado, quiero que existan **Incidencias** en caso de que ocurra algo inesperado que influya en el normal desarrollo del **Proyecto**. La **Incidencia** tiene una descripción y la hora exacta a la que ocurrió n(la fecha es obtenida del parte al que pertenece). Las **Incidencias** van relacionadas con el **Parte de trabajo** del día en el que haya ocurrido la **Incidencia**. Además, si hay algún Trabajador involucrado en la **Incidencia** me gustaría poder relacionarlo con la **Incidencia**.
+Como Encargado, quiero que existan **Incidencias** en caso de que ocurra algo inesperado que influya en el normal desarrollo del **Proyecto**. La **Incidencia** tiene una descripción y la hora exacta a la que ocurrió (la fecha es obtenida del parte al que pertenece). Las **Incidencias** van relacionadas con el **Parte de trabajo** del día en el que haya ocurrido la **Incidencia**. Además, si hay algún Trabajador involucrado en la **Incidencia** me gustaría poder relacionarlo con la **Incidencia**.
 
 
 ##### R.I.05. Información de partes
@@ -376,11 +376,65 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 
 ## 7. Modelo relacional en 3FN
 
-- Relaciones obtenidas al aplicar la transformación del modelo conceptual.
+
+**Proyectos**(id, encargadoId, nombre, ubicación, estado)
+    PK(id)
+    FK(encargadoId)/Encargados
+
+**Partes**(id, proyectoId, fecha)
+    PK(id)
+    FK(proyectoId)/Proyectos
+
+**DetallesDeParte**(id, trabajadorId, parteId turno, horaEntrada, horaSalida, actividadesRealizadas, notas)
+    PK(id)
+    FK(trabajadorId)/Trabajadores
+    FK(parteId)/Partes
+    AK(trabajadorId, parteId)
+
+**RegistrosAuditorías**(id, detalleDeParteId fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo, motivoCambio)
+    PK(id)
+    FK(detalleDeParteId)/DestallesDeParte
+
+**Equipos**(id, proyectoId, matriculaVehiculo)
+    PK(id)
+    FK(proyectoId)/Proyectos
+    AK(matriculaVehiculo)
+
+**AsociacionesTrabajadoresEquipos**(id, trabajadorId, equipoId, esLider)
+    PK(id)
+    FK(trabajadorId)/Trabajadores
+    FK(equipoId)/Equipos
+    AK(trabajadorId,equipoId)
+
+**Incidencia**(id, parteId, trabajadorId, fecha, descripcion)
+    PK(id)
+    FK(parteId)/Partes
+    FK(trabajadorId)/Trabajadores
+
+    
+
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
 
-- si se identificaron jerarquías en el MC.
+Para realizar la transformación de jerarquías hemos creado una relación para cada clase de la jerarquía, es decir, contaremos con cuatro relaciones, una para la entidad padre y una por cada una de las entidades hijas.
+
+**Usuarios**(id, nombreCompleto, correo, password, dni)
+    PK(id)
+    AK(dni)
+    AK(correo)
+
+**Administradores**(usuarioId, departamento)
+    PK(usuarioId)
+    FK(usuarioOId)/Usuario
+
+**Encargados**(usuarioId, telefonoCoporativo)
+    PK(usuarioId)
+    FK(usuarioId)/Usuario
+
+**Trabajador**(usuarioId, numeroSeguridadSocial, especialidad, tipoPago)
+    PK(usuarioId)
+    FK(usuarioId)/Usuario
+    AK(numeroSeguridadSocial)
 
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
