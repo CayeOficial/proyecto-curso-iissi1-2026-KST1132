@@ -1,4 +1,14 @@
-DROP TABLE IF EXISTS;
+DROP TABLE IF EXISTS registro_auditoria;
+DROP TABLE IF EXISTS detalle_de_parte;
+DROP TABLE IF EXISTS incidencias;
+DROP TABLE IF EXISTS asociacion_trabajador_equipo;
+DROP TABLE IF EXISTS equipo;
+DROP TABLE IF EXISTS partes;
+DROP TABLE IF EXISTS proyectos;
+DROP TABLE IF EXISTS trabajadores;
+DROP TABLE IF EXISTS encargados;
+DROP TABLE IF EXISTS administradores;
+DROP TABLE IF EXISTS usuarios;
 
 CREATE TABLE usuarios (
     id INT PRIMARY KEY AUTO_INCREMENT,
