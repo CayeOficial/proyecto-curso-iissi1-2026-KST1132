@@ -264,6 +264,13 @@ Un **Proyecto** solo puede tener un Encargado principal asignado para una fecha 
 - Como Encargado, no puedo acceder a más de un **Proyecto** por jornada. 
 - Como Encargado, debo ver y gestionar un **Proyecto** por jornada.
 
+##### R.N.09. Unicidad de líder por equipo
+Un equipo solo puede tener un único Trabajador designado como líder de forma simultánea.
+
+**Prueba de aceptación**
+- Como Administrador, intento asignar un segundo líder a un equipo que ya cuenta con uno activo y el sistema me lo impide mostrando un mensaje de error.
+- Como Administrador, asigno un líder a un equipo que no tiene ninguno y el sistema lo registra correctamente.
+
 ### 4.2. Mapa de historias de usuario (opcional)
 
 [Link](https://github.com/users/CayeOficial/projects/2/views/1)

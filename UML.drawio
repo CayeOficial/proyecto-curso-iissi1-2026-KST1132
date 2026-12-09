@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="zloSKj7v8hW3CowBpp7M" name="Página-1">
-        <mxGraphModel dx="1846" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2170" dy="1175" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -81,6 +81,11 @@
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;" value="*" vertex="1">
                     <mxGeometry height="30" width="60" x="-90" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="aXTOHUqtDXhcPyuD0VK3-3" edge="1" parent="1" source="KhEs2STjmKOhzSE4VA-o-16" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-220.42857142857156" y="600" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="KhEs2STjmKOhzSE4VA-o-16" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;br&gt;AsociaciónTrabajadorEquipo" vertex="1">
                     <mxGeometry height="60" width="180" x="-310" y="495" as="geometry"/>
@@ -300,7 +305,7 @@
                     <mxGeometry height="30" width="200" x="-270" y="250" as="geometry"/>
                 </mxCell>
                 <mxCell id="LA20OujGT3-UukmQwTYC-2" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;/div&gt;RegistroAuditoria" vertex="1">
-                    <mxGeometry height="220" width="200" x="410" y="870" as="geometry"/>
+                    <mxGeometry height="190" width="200" x="410" y="870" as="geometry"/>
                 </mxCell>
                 <mxCell id="LA20OujGT3-UukmQwTYC-3" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="fechaEjecucion: date=CURDATE()" vertex="1">
                     <mxGeometry height="30" width="200" y="40" as="geometry"/>
@@ -380,6 +385,12 @@
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="-520" y="564.6470588235293" as="targetPoint"/>
                     </mxGeometry>
+                </mxCell>
+                <mxCell id="aXTOHUqtDXhcPyuD0VK3-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;spacingRight=12;spacingLeft=12;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;R.N.09&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Un equipo solo puede tener un único Trabajador designado como líder de forma simultánea.&amp;nbsp;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="160" width="160" x="420" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="aXTOHUqtDXhcPyuD0VK3-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;(R.N.09)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="30" width="60" x="-250" y="600" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
