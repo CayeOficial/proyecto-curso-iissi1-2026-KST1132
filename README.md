@@ -163,6 +163,13 @@ Como Encargado, quiero poder consultar la información del proyecto que tengo as
 - Si accedo a la información de mi proyecto asignado, puedo consultar su ubicación, estado y equipos asociados.
 - Si intento consultar la información de un proyecto que no tengo asignado, el sistema me deniega el acceso.
 
+#### R.F.11. Consulta de registros de auditoría
+
+Como Administrador, quiero poder consultar los registros de auditoría de los partes en un mes concreto, para asegurar la validez legal de los datos.
+
+**Pruebas de aceptación**
+- Si soy Administrador y accedo a los registros de auditoría de un mes concreto, puedo verlos.
+- Si no soy Administrador y accedo a los registros de auditoría de un mes concreto, el sistema me deniega el acceso.
 
 #### 4.1.1. Requisitos de información
 
@@ -336,19 +343,19 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 
 ### 6.2. Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos funcionales
 
-|                          | RF-1       | RF-2       | RF-3       | RF-4       | RF-5        | RF-6       | RF-7       | RF-8       | RF-9       | RF-10      | 
-|:-------------------------|:-----------|:-----------|:-----------|:-----------|:------------|:-----------|:-----------|:-----------|:-----------|:-----------|
-|Usuario (*)               |            |            |            |            |             |            |            |            |            |            |
-|Trabajador                |            |X           |X           |X           |X            |            |            |            |X           |            |
-|Encargado                 |X           |            |            |X           |             |X           |            |X           |            |X           |
-|Administrador             |            |X           |            |X           |X            |            |X           |X           |            |            |
-|Equipo                    |            |            |            |            |             |            |            |X           |            |            |
-|AsociaciónTrabajadorEquipo|            |            |            |            |             |            |            |X           |            |            |
-|Parte                     |X           |X           |X           |            |             |X           |X           |            |            |            |
-|Proyecto                  |X           |X           |            |            |             |X           |X           |            |            |X           |
-|Incidencia                |            |            |            |            |             |X           |            |            |            |            |
-|DetalleDeParte            |            |X           |X           |X           |             |            |X           |            |X           |            |
-|Auditoría                 |            |            |            |            |             |            |            |            |            |            |
+|                            | RF-1 | RF-2 | RF-3 | RF-4 | RF-5 | RF-6 | RF-7 | RF-8 | RF-9 | RF-10 | RF-11 |
+| :------------------------- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---- | ----- |
+| Usuario (*)                |      |      |      |      |      |      |      |      |      |       |       |
+| Trabajador                 |      | X    | X    | X    | X    |      |      |      | X    |       |       |
+| Encargado                  | X    |      |      | X    |      | X    |      | X    |      | X     |       |
+| Administrador              |      | X    |      | X    | X    |      | X    | X    |      |       |       |
+| Equipo                     |      |      |      |      |      |      |      | X    |      |       |       |
+| AsociaciónTrabajadorEquipo |      |      |      |      |      |      |      | X    |      |       |       |
+| Parte                      | X    | X    | X    |      |      | X    | X    |      |      |       |       |
+| Proyecto                   | X    | X    |      |      |      | X    | X    |      |      | X     |       |
+| Incidencia                 |      |      |      |      |      | X    |      |      |      |       |       |
+| DetalleDeParte             |      | X    | X    | X    |      |      | X    |      | X    |       |       |
+| Auditoría                  |      |      |      |      |      |      |      |      |      |       | X     |
 
 \* Usuario es una clase abstracta de la que heredan Trabajador, Encargado y Administrador.
 
