@@ -32,7 +32,7 @@ Por otro lado, se exige una forma en la que los propios Trabajadores, de forma i
 
 ## 2. Glosario de términos
 
-- Detalle de parte: entrada (fila), correspondiente a un Trabajador y parte de trabajo concreto, que incluye su registro de jornada (hora de entrada y salida, actividades realizadas, notas del Trabajador e incidencias)
+- Detalle de parte: entrada (fila), correspondiente a un Trabajador y parte de trabajo concreto, que incluye su registro de jornada (hora de entrada y salida, actividades realizadas y  notas del Trabajador)
 - Incidencia: registro asignado a un Parte que se utiliza para referirse a un suceso importante que afecta al correcto desarrollo de la jornada o proyecto.
 - Tipo de pago: propiedad de un Trabajador que indica la forma de percibir su pago mensual. Tipos disponibles:
     - Por administración: se calcula el total de horas trabajadas a lo largo del mes, y su líquido a percibir a partir de ese dato y un coste por hora que tiene asociado el Trabajador.
@@ -51,15 +51,15 @@ Se deben de crear **Partes de trabajo** para cada **Proyecto** de forma que se p
 
 #### R.G.02. Gestión de Incidencias
 
-los Encargados y Personal de Oficina (Administradores) pueden crear y visualizar **Incidencias** asociadas a un **Parte de trabajo** concreto, así como los Trabajadores asociados a dicha **Incidencia** (si los hubiera).
+Los Encargados y Personal de Oficina (Administradores) pueden crear y visualizar **Incidencias** asociadas a un **Parte de trabajo** concreto, así como el Trabajador asociado a dicha **Incidencia** (si lo hubiera).
 
-#### R.G.03. Gestión de Grupos
+#### R.G.03. Gestión de Equipos
 
-El sistema gestionará grupos formados por los Trabajadores del proyecto, de modo que puedan encontrarse organizados por vehículo de empresa el cual tienen asociado como grupo y puedan ser manipulados como un único conjunto en caso de ser necesario.
+El sistema gestionará equipos formados por los Trabajadores del proyecto, de modo que puedan encontrarse organizados por vehículo de empresa el cual tienen asociado como equipo y puedan ser manipulados como un único conjunto en caso de ser necesario.
 
 ### 3.2. Usuarios del sistema
 
-El cliente, al corresponder a una empresa privada, exige un software cuyo uso sea privado de forma que solo puedan tener acceso al software solo aquellos usuarios que hayan sido registrados previamente, y recibido un usuario y una contraseña concreta para poder acceder a esta (Trabajadores / miembros de la empresa). Por ende, los usuarios que harán uso de la aplicación se clasifican en:
+El cliente, al corresponder a una empresa privada, exige un software cuyo uso sea privado de forma que puedan tener acceso al software solo aquellos usuarios que hayan sido registrados previamente, y recibido un usuario y una contraseña concreta para poder acceder a esta (Trabajadores / miembros de la empresa). Por ende, los usuarios que harán uso de la aplicación se clasifican en:
 
 - Administrador: rol otorgado a los jefes y Personal de Oficina, los cuales tendrán acceso a toda la información y permisos del sistema, de forma que dicho Personal de Oficina pueda desempeñar sus labores almacenando y comprobando todos los **Partes de trabajo** del día correspondiente.
 
@@ -121,10 +121,10 @@ Como Personal de Oficina, quiero poder consultar de aquellos Trabajadores cuyo *
 
 #### R.F.06. Consulta de incidencias
 
-Como Encargado quiero poder, consultar **Incidencias** asociadas a un **Parte de trabajo** para llevar un registro de los eventos inesperados que afectan al normal desarrollo del **Proyecto**, así como los trabajadores asociados (si hay).
+Como Encargado quiero poder consultar **Incidencias** asociadas a un **Parte de trabajo** para llevar un registro de los eventos inesperados que afectan al normal desarrollo del **Proyecto**, así como el trabajador asociado (si hay).
 
 **Pruebas de aceptación**
-- Si creo una **Incidencia**, el Personal de Oficina debe poder ver la **Incidencia** y los Trabajadores asociados a ella (si los hubiera).
+- Si creo una **Incidencia**, el Personal de Oficina debe poder ver la **Incidencia** y el Trabajador asociado a ella (si lo hubiera).
 - Si creo una **Incidencia**, debe no ser visible para otro tipo de personal ajeno al especificado anteriormente.
 - Se debe aplicar la regla de negocio R.N.06
 
@@ -133,16 +133,16 @@ Como Encargado quiero poder, consultar **Incidencias** asociadas a un **Parte de
 Como Administrador quiero poder consultar cualquier **Parte de trabajo**, tanto de días anteriores como los del día actual, para corregir errores si los hubiera.
 
 **Pruebas de aceptación**
-- En el apartado de **Partes de trabajo** debo tener un listado de aquellos cuyo **Proyecto** me encargo.
+- En el apartado de **Partes de trabajo** debo tener un listado de todos los **Partes de trabajo** de todos los **Proyectos** del sistema.
 - Si no soy Administrador, no debo de tener permisos para acceder a la sección de **Partes de trabajo** almacenados.
 - Se debe aplicar la regla de negocio R.N.02
 
-#### R.F.08. Consulta de grupos y vehículos
+#### R.F.08. Consulta de equipos y vehículos
 
-Como Personal de Oficina quiero poder consultar los grupos de trabajo que los Encargados crean, así como el vehículo que tienen asociado
+Como Personal de Oficina quiero poder consultar los equipos de trabajo que los Encargados crean, así como el vehículo que tienen asociado
 
 **Pruebas de aceptación**
-- Si soy Administrador, puedo ver los grupos y los vehículos.
+- Si soy Administrador, puedo ver los equipos y los vehículos.
 - Si no soy Administrador, no debo tener acceso a esa información.
 
 
@@ -175,12 +175,12 @@ Como Administrador, quiero poder consultar los registros de auditoría de los pa
 
 ##### R.I.01. Información de usuarios
 
-Como Administrador quiero que existan usuarios en el sistema de un tipo determinado (Administrador, Encargado o Trabajador) para dar acceso al sistema al personal de la empresa. Estos deben contener el nombre completo, un email y una contraseña; y el DNI. Asimismo, el Trabajador debe tener atributos adicionales: número de seguridad social, especialidad y un tipo de pago, el cual podrá ser **Por producción**,**Por administración** o **Por jornada**. Los Encargados deben tener además almacenado su teléfono corporativo. El administrador, por último, contará con un departamento específico al que pertenecerá dentro de la oficina.
+Como Administrador quiero que existan usuarios en el sistema de un tipo determinado (Administrador, Encargado o Trabajador) para dar acceso al sistema al personal de la empresa. Estos deben contener el nombre completo, un email y una contraseña; y el DNI. Asimismo, el Trabajador debe tener atributos adicionales: número de seguridad social, especialidad y un tipo de pago, el cual podrá ser **Por producción**, **Por administración** o **Por jornada**. Los Encargados deben tener además almacenado su teléfono corporativo. El administrador, por último, contará con un departamento específico al que pertenecerá dentro de la oficina.
 
 
 ##### R.I.02. Información de equipos
 
-Como personal de oficina, necesito que los Trabajadores puedan agruparse formando equipos de modo que a la hora de poder asociarles incentivos o el pago asociado a su producción, este pueda ir destinado al propio equipo. Esto también beneficia a lo hora de adjudicarles un vehículo de empresa. Un equipo, por ende, cuenta con un conjunto de Trabajadores y un vehículo asociado, identificado por su matrícula.
+Como personal de oficina, necesito que los Trabajadores puedan agruparse formando equipos de modo que a la hora de poder asociarles incentivos o el pago asociado a su producción, este pueda ir destinado al propio equipo. Esto también beneficia a la hora de adjudicarles un vehículo de empresa. Un equipo, por ende, cuenta con un conjunto de Trabajadores y un vehículo asociado, identificado por su matrícula. Asimismo, cada equipo puede tener un líder.
 
 ##### R.I.03. Información de proyectos
 
@@ -198,7 +198,7 @@ Como Administrador, necesito que cada uno de los **Proyectos** con los que cuent
 
 
 ##### R.I.06. Información de auditorías
-Como Administrador, necesito que exista un historial de auditoría para cada acción realizada sobre los partes de trabajo diarios y sus detalles asociados. Este registro debe activarse cada vez que un **Parte de trabajo** o un **Detalle de parte** sea creado, modificado o eliminado, con el fin de garantizar la seguridad y trazabilidad de los datos de las obras. Cada uno de estos registros cuenta con un identificador de usuario, fecha y hora concreta y tipo de operación.
+Como Administrador, necesito que exista un historial de auditoría para cada acción realizada sobre los partes de trabajo diarios y sus detalles asociados. Este registro debe activarse cada vez que un **Detalle de parte** sea modificado, con el fin de garantizar la seguridad y trazabilidad de los datos de las obras. Cada uno de estos registros cuenta con una fecha y hora cuando se realizó la modificación y qué clave (atributo) se ha modificado y su valor anterior y nuevo, respectivamente.
 
 
 ##### R.I.07. Información de detalles de parte
@@ -208,7 +208,7 @@ Como Trabajador, necesito que existan detalles asociados a mí como Trabajador d
 #### 4.1.2. Reglas de negocio
 
 ##### R.N.01. Turnos de trabajo
-Cada Trabajador tiene asignado un turno (Mañana 7:00 - 15:00 o Tarde 17:00 - 22:00) y no puede registrar una hora de llegada anterior a la del inicio del turno, pero sí posterior a la de fin de turno.
+Cada Trabajador tiene asignado un turno (Mañana 7:00 - 15:00 o Tarde 17:00 - 22:00) y no puede registrar una hora de llegada anterior a la del inicio del turno, pero sí una hora de salida posterior a la de fin de turno.
 
 **Prueba de aceptación**
 - Como Trabajador, no debo poder registrar una hora de llegada anterior a la de inicio de mi turno.
@@ -219,7 +219,7 @@ La hora de entrada y salida no puede ser modificada ni por el Encargado ni por e
 
 **Prueba de aceptación**
 - Como Trabajador, accedo a los **Detalles de parte** asociados a mí pero una vez se inserta la hora de llegada, me salta un error al intentar modificarla.
-- Como Administrador del sistema, puedo acceder a un **Parte de trabajo** concreto y modifico la fecha que ha sido introducida de forma errónea.
+- Como Administrador del sistema, puedo acceder a un **Parte de trabajo** concreto y modifico la hora que ha sido introducida de forma errónea.
 
 ##### R.N.03. Ubicación a la hora de registrar la jornada
 Los Trabajadores deben activar la ubicación de su dispositivo a la hora de registrar su jornada, si se encuentran en un rango de 250 metros respecto a la ubicación del **Proyecto**, pueden continuar con la acción; en caso contrario no.
@@ -253,11 +253,11 @@ Solo los Encargados deben poder crear **Incidencias**, y siempre relacionadas co
 Un Trabajador solo puede registrar su jornada en un **Proyecto** si previamente ha sido asignado de manera activa a dicho **Proyecto** por parte del Administrador o Personal de Oficina para la fecha correspondiente.
 
 **Prueba de aceptación**
-- Como Trabajador, intento acceder a otro **Proyecto** el cual no me corresponde y recibo un mensaje de error indicando que ese **Proyecto** se me ha sido asignado aún.
+- Como Trabajador, intento acceder a otro **Proyecto** el cual no me corresponde y recibo un mensaje de error indicando que ese **Proyecto** no se me ha asignado aún.
 - Como trabajador, puedo acceder a aquellos **Proyectos** a los que he sido asignado y poder registrar mi jornada.
 
 
-##### R.N.8. Asignación y exclusividad de Encargados
+##### R.N.08. Asignación y exclusividad de Encargados
 Un **Proyecto** solo puede tener un Encargado principal asignado para una fecha dada. Un mismo Encargado no puede gestionar más de un **Proyecto** activo de manera simultánea en la misma jornada laboral.
 
 **Prueba de aceptación**
@@ -299,21 +299,19 @@ Como en el sistema se guardan datos sensibles (DNI, número de seguridad social)
 ![Diagrama](UML.svg)
 ### 5.2. Escenarios de prueba 
 
-- con descripción textual y diagrama de objetos UML.
-
 Para validar el modelo, se definen los siguientes escenarios de instanciación con sus respectivos diagramas y objetivos.
 
 #### Escenario de prueba EP-01: Registro hora de entrada.
 
 **Objetivo:** Comprobar que un trabajador asignado al proyecto puede registrar correctamente su hora de entrada estando dentro del rango geográfico permitido y dentro de su turno de trabajo.
 
-**Descripcion textual:** El trabajador Alejandro García, asignado a un equipo (con matrícula `6767HYN`) dentro del proyecto activo "Rehabilitación Centro", registra su hora de llegada (07:15) en su turno de mañana (07:00 - 15:00) estando ubicado a 50 metros de la obra. El sistema valida la ubicación y genera el correspondiente detalle de parte vinculado al parte de trabajo del día actual (6/7/2026).
+**Descripción textual:** El trabajador Alejandro García, asignado a un equipo (con matrícula `6767HYN`) dentro del proyecto activo "Rehabilitación Centro", registra su hora de llegada (07:15) en su turno de mañana (07:00 - 15:00) estando ubicado a 50 metros de la obra. El sistema valida la ubicación y genera el correspondiente detalle de parte vinculado al parte de trabajo del día actual (6/7/2026).
 
 - `t1:Trabajador` (nombreCompleto="Alejandro García") vinculado (pertenece a) con `e1:Equipo` 
 - `p1:Proyecto` (nombre="Rehabilitación Centro", ubicacion="Calle Susona")
-- `e1:Equipo` (matriculaVehiculo="6767HYN) vinculado (trabaja en) con `p1:Proyecto`
+- `e1:Equipo` (matriculaVehiculo="6767HYN") vinculado (trabaja en) con `p1:Proyecto`
 - `P1:Parte` (fecha=6/7/2026) vinculado (pertenece a) con `p1:Proyecto`
-- `dp1:Detalle de Parte` (turno=TipoTurno.MAÑANA, horaEntrada="7:15") vinculado (pertence a) con `P1:Parte` y `t1:Trabajador`
+- `dp1:Detalle de Parte` (turno=TipoTurno.MAÑANA, horaEntrada="7:15") vinculado (pertenece a) con `P1:Parte` y `t1:Trabajador`
 
 ![EP-01 Imagen](images/EP-01.drawio.svg)
 
@@ -322,11 +320,11 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 
 **Objetivo:** Validar que el sistema impide que un mismo encargado gestione simultáneamente más de un proyecto activo.
 
-**Descripcion textual:** Se intenta asignar al *encargado* (Jose Antonio Primo de Rivera) como líder del proyecto *Construcción Urbanización Torremolinos* cuyo estado es activo para la fecha 10/11/2026, cuando dicho encargado ya figura comno líder activo asignado al proyecto *Construcción Faro de Ceuta* (tipoEstado.ACTIVO).
+**Descripción textual:** Se intenta asignar al *encargado* (Jose Antonio Morales) como líder del proyecto *Construcción Urbanización Torremolinos* cuyo estado es activo para la fecha 10/11/2026, cuando dicho encargado ya figura como líder activo asignado al proyecto *Construcción Faro de Ceuta* (TipoEstado.ACTIVO).
 
-- `e1:Encargado` (nombreCompleto="Jose Antonio Primo de Rivera")
-- `p1:Proyecto` (nombre="Construcción Urbanización Torremolinos", estado=tipoEstado.ACTIVO)
-- `p2:Proyecto` (nombre="Construcción Faro de Ceuta", estado=tipoEstado.ACTIVO)
+- `e1:Encargado` (nombreCompleto="Jose Antonio Morales")
+- `p1:Proyecto` (nombre="Construcción Urbanización Torremolinos", estado=TipoEstado.ACTIVO)
+- `p2:Proyecto` (nombre="Construcción Faro de Ceuta", estado=TipoEstado.ACTIVO)
 - `R.N.08` Se aplica regla de negocio
 
 ![EP-02 Imagen](images/EP-02.drawio.svg)
@@ -338,11 +336,11 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 |:-------------------------|:-----------|:-----------|:-----------|:-----------| :-----------|:-----------|:-----------|
 |Usuario                   |X           |            |            |            |             |            |            |
 |Trabajador                |X           |X           |            |X           |X            |            |X           |
-|Encargado                 |X           |            |X           |X           |             |            |            |
+|Encargado                 |X           |            |X           |X           |             |            | X           |
 |Administrador             |X           |X           |X           |            |X            |X           |            |
 |Equipo                    |            |X           |X           |            |             |            |            |
 |AsociaciónTrabajadorEquipo|            |X           |            |            |             |            |            |
-|Parte                     |            |            |X           |X           |X            |            |X           |
+|Parte                     |            |            |X           |X           |X            | X           |X           |
 |Proyecto                  |            |            |X           |X           |X            |            |            |
 |Incidencia                |            |            |            |X           |X            |            |            |
 |DetalleDeParte            |            |            |            |            |X            |X           |X           |
@@ -353,36 +351,34 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 |                            | RF-1 | RF-2 | RF-3 | RF-4 | RF-5 | RF-6 | RF-7 | RF-8 | RF-9 | RF-10 | RF-11 |
 | :------------------------- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---- | ----- |
 | Usuario (*)                |      |      |      |      |      |      |      |      |      |       |       |
-| Trabajador                 |      | X    | X    | X    | X    |      |      |      | X    |       |       |
+| Trabajador                 |      | X    | X    | X    | X    | X     |      |      | X    |       |       |
 | Encargado                  | X    |      |      | X    |      | X    |      | X    |      | X     |       |
-| Administrador              |      | X    |      | X    | X    |      | X    | X    |      |       |       |
-| Equipo                     |      |      |      |      |      |      |      | X    |      |       |       |
+| Administrador              |      | X    |      | X    | X    | X     | X    | X    |      |       | X      |
+| Equipo                     |      |      |      |      |      |      |      | X    |      | X      |       |
 | AsociaciónTrabajadorEquipo |      |      |      |      |      |      |      | X    |      |       |       |
-| Parte                      | X    | X    | X    |      |      | X    | X    |      |      |       |       |
+| Parte                      | X    | X    | X    |      |      | X    | X    |      |      |       | X      |
 | Proyecto                   | X    | X    |      |      |      | X    | X    |      |      | X     |       |
 | Incidencia                 |      |      |      |      |      | X    |      |      |      |       |       |
-| DetalleDeParte             |      | X    | X    | X    |      |      | X    |      | X    |       |       |
+| DetalleDeParte             |      | X    | X    | X    | X     |      | X    |      | X    |       | X      |
 | Auditoría                  |      |      |      |      |      |      |      |      |      |       | X     |
 
 \* Usuario es una clase abstracta de la que heredan Trabajador, Encargado y Administrador.
 
 ### 6.3. Matriz de trazabilidad entre los elementos del modelo conceptual y las reglas de negocio
 
-|                          | RN-1       | RN-2       | RN-3       | RN-4       | RN-5        | RN-6       | RN-7       | RN-8       | 
-|:-------------------------|:-----------|:-----------|:-----------|:-----------| :-----------|:-----------|:-----------|:-----------|
-|Usuario                   |            |            |            |            |             |            |            |            |
-|Trabajador                |X           |X           |X           |X           |X            |            |X           |            |
-|Encargado                 |            |X           |            |            |X            |X           |            |X           |
-|Administrador             |            |X           |            |            |             |            |            |            |
-|Equipo                    |            |            |            |            |             |            |            |            |
-|AsociaciónTrabajadorEquipo|            |            |            |            |             |            |            |            |
-|Parte                     |            |            |            |            |             |X           |            |            |
-|Proyecto                  |            |            |X           |X           |             |            |X           |X           |
-|Incidencia                |            |            |            |            |             |X           |            |            |
-|DetalleDeParte            |X           |X           |X           |            |X            |            |            |            |
-|Auditoría                 |            |X           |            |            |             |            |            |            |
-
-
+|                            | RN-1 | RN-2 | RN-3 | RN-4 | RN-5 | RN-6 | RN-7 | RN-8 | RN-9 |
+| :------------------------- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---- |
+| Usuario                    |      |      |      |      |      |      |      |      |      |
+| Trabajador                 | X    | X    | X    | X    | X    |      | X    |      | X    |
+| Encargado                  |      | X    |      |      | X    | X    |      | X    |      |
+| Administrador              |      | X    |      |      |      |      | X    |      | X    |
+| Equipo                     |      |      |      |      |      |      | X    |      | X    |
+| AsociaciónTrabajadorEquipo |      |      |      |      |      |      | X    |      | X    |
+| Parte                      |      |      |      | X    |      | X    |      |      |      |
+| Proyecto                   |      |      | X    | X    |      |      | X    | X    |      |
+| Incidencia                 |      |      |      |      |      | X    |      |      |      |
+| DetalleDeParte             | X    | X    | X    | X    | X    |      |      |      |      |
+| Auditoría                  |      | X    |      |      |      |      |      |      |      |
 
 
 
@@ -391,48 +387,49 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 ## 7. Modelo relacional en 3FN
 
 
-**Proyectos**(id, encargadoId, nombre, ubicación, estado)
+**Proyectos**(id, encargadoId, nombre, ubicacion, estado)
     PK(id)
     FK(encargadoId)/Encargados
 
 **Partes**(id, proyectoId, fecha)
     PK(id)
     FK(proyectoId)/Proyectos
+    AK(proyectoId, fecha)
 
-**DetallesDeParte**(id, trabajadorId, parteId turno, horaEntrada, horaSalida, actividadesRealizadas, notas)
+**DetallesDeParte**(id, trabajadorId, parteId, turno, horaEntrada, horaSalida, actividadesRealizadas, notas)
     PK(id)
     FK(trabajadorId)/Trabajadores
     FK(parteId)/Partes
     AK(trabajadorId, parteId)
 
-**RegistrosAuditorías**(id, detalleDeParteId fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo, motivoCambio)
+**RegistrosAuditorias**(id, detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo)
     PK(id)
-    FK(detalleDeParteId)/DestallesDeParte
+    FK(detalleDeParteId)/DetallesDeParte
 
 **Equipos**(id, proyectoId, matriculaVehiculo)
     PK(id)
     FK(proyectoId)/Proyectos
 
-**AsociacionesTrabajadoresEquipos**(id, trabajadorId, equipoId, esLider)
+**AsociacionesTrabajadorEquipo**(id, trabajadorId, equipoId, esLider)
     PK(id)
     FK(trabajadorId)/Trabajadores
     FK(equipoId)/Equipos
     AK(trabajadorId,equipoId)
 
-**Incidencia**(id, parteId, trabajadorId, fecha, descripcion)
+**Incidencias**(id, parteId, trabajadorId, hora, descripcion)
     PK(id)
     FK(parteId)/Partes
     FK(trabajadorId)/Trabajadores
 
 En otra forma:
 ```
-Proyectos(!id, @encargadoId, nombre, ubicación, estado)
-Partes(!id, @proyectoId, fecha)
+Proyectos(!id, @encargadoId, nombre, ubicacion, estado)
+Partes(!id, @proyectoId, fecha, #(proyectoId, fecha))
 DetallesDeParte(!id, @trabajadorId, @parteId, turno, horaEntrada, horaSalida, actividadesRealizadas, notas, #(trabajadorId, parteId))
-RegistrosAuditorías(!id, @detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo, motivoCambio)
+RegistrosAuditorias(!id, @detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo)
 Equipos(!id, @proyectoId, matriculaVehiculo)
-AsociacionesTrabajadoresEquipos(!id, @trabajadorId, @equipoId, esLider, #(trabajadorId, equipoId))
-Incidencia(!id, @parteId, @trabajadorId, fecha, descripcion)
+AsociacionesTrabajadorEquipo(!id, @trabajadorId, @equipoId, esLider, #(trabajadorId, equipoId))
+Incidencias(!id, @parteId, @trabajadorId, hora, descripcion)
 ```
     
 
@@ -447,23 +444,23 @@ Para realizar la transformación de jerarquías hemos creado una relación para 
 
 **Administradores**(usuarioId, departamento)
     PK(usuarioId)
-    FK(usuarioId)/Usuario
+    FK(usuarioId)/Usuarios
 
-**Encargados**(usuarioId, telefonoCoporativo)
+**Encargados**(usuarioId, telefonoCorporativo)
     PK(usuarioId)
-    FK(usuarioId)/Usuario
+    FK(usuarioId)/Usuarios
 
-**Trabajador**(usuarioId, numeroSeguridadSocial, especialidad, tipoPago)
+**Trabajadores**(usuarioId, numeroSeguridadSocial, especialidad, tipoPago)
     PK(usuarioId)
-    FK(usuarioId)/Usuario
+    FK(usuarioId)/Usuarios
     AK(numeroSeguridadSocial)
 
 En otra forma:
-````
+```
 Usuarios(!id, nombreCompleto, correo, password, dni, #correo)
 Administradores(!@usuarioId, departamento)
 Encargados(!@usuarioId, telefonoCorporativo)
-Trabajador(!@usuarioId, numeroSeguridadSocial, especialidad, tipoPago, #numeroSeguridadSocial)
+Trabajadores(!@usuarioId, numeroSeguridadSocial, especialidad, tipoPago, #numeroSeguridadSocial)
 ```
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
