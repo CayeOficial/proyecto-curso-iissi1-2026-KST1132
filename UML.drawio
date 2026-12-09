@@ -317,9 +317,6 @@
                 <mxCell id="LA20OujGT3-UukmQwTYC-7" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="valorNuevo" vertex="1">
                     <mxGeometry height="30" width="200" y="160" as="geometry"/>
                 </mxCell>
-                <mxCell id="LA20OujGT3-UukmQwTYC-8" parent="LA20OujGT3-UukmQwTYC-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="motivoCambio" vertex="1">
-                    <mxGeometry height="30" width="200" y="190" as="geometry"/>
-                </mxCell>
                 <mxCell id="K_Ls31R2eVMVjV3CNJkg-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="perteneceA" vertex="1">
                     <mxGeometry height="30" width="60" x="-510" y="840" as="geometry"/>
                 </mxCell>
