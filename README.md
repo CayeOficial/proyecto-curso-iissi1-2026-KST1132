@@ -398,7 +398,6 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 **Equipos**(id, proyectoId, matriculaVehiculo)
     PK(id)
     FK(proyectoId)/Proyectos
-    AK(matriculaVehiculo)
 
 **AsociacionesTrabajadoresEquipos**(id, trabajadorId, equipoId, esLider)
     PK(id)
@@ -411,21 +410,30 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
     FK(parteId)/Partes
     FK(trabajadorId)/Trabajadores
 
+En otra forma:
+```
+Proyectos(!id, @encargadoId, nombre, ubicación, estado)
+Partes(!id, @proyectoId, fecha)
+DetallesDeParte(!id, @trabajadorId, @parteId, turno, horaEntrada, horaSalida, actividadesRealizadas, notas, #(trabajadorId, parteId))
+RegistrosAuditorías(!id, @detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo, motivoCambio)
+Equipos(!id, @proyectoId, matriculaVehiculo)
+AsociacionesTrabajadoresEquipos(!id, @trabajadorId, @equipoId, esLider, #(trabajadorId, equipoId))
+Incidencia(!id, @parteId, @trabajadorId, fecha, descripcion)
+```
     
 
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
 
-Para realizar la transformación de jerarquías hemos creado una relación para cada clase de la jerarquía, es decir, contaremos con cuatro relaciones, una para la entidad padre y una por cada una de las entidades hijas.
+Para realizar la transformación de jerarquías hemos creado una relación para cada clase de la jerarquía, es decir, contaremos con cuatro relaciones, una para la entidad padre y una por cada una de las entidades hijas. Esto nos permite eliminar valores nulos (NULL) en las columnas, ya que la mayoría de usuarios del sistema son Trabajadores. Al separarlos en tablas propias, los atributos exclusivos solo existen en las filas que realmente los usan, manteniendo la integridad y limpieza de los datos sin columnas vacías para el resto de usuarios. Si más adelante se incorpora un nuevo rol con atributos propios, basta con crear una nueva tabla referenciando a Usuarios(id) sin modificar la estructura de las tablas existentes.
 
 **Usuarios**(id, nombreCompleto, correo, password, dni)
     PK(id)
-    AK(dni)
     AK(correo)
 
 **Administradores**(usuarioId, departamento)
     PK(usuarioId)
-    FK(usuarioOId)/Usuario
+    FK(usuarioId)/Usuario
 
 **Encargados**(usuarioId, telefonoCoporativo)
     PK(usuarioId)
@@ -436,6 +444,13 @@ Para realizar la transformación de jerarquías hemos creado una relación para 
     FK(usuarioId)/Usuario
     AK(numeroSeguridadSocial)
 
+En otra forma:
+````
+Usuarios(!id, nombreCompleto, correo, password, dni, #correo)
+Administradores(!@usuarioId, departamento)
+Encargados(!@usuarioId, telefonoCorporativo)
+Trabajador(!@usuarioId, numeroSeguridadSocial, especialidad, tipoPago, #numeroSeguridadSocial)
+```
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
 
