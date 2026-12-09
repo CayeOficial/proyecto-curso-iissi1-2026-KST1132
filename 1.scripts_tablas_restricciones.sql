@@ -13,10 +13,10 @@ DROP TABLE IF EXISTS usuarios;
 CREATE TABLE usuarios (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nombre_completo VARCHAR(255) NOT NULL,
-    email VARCHAR(255) NOT NULL CHECK
+    email VARCHAR(255) NOT NULL CONSTRAINT email_valido CHECK
         REGEXP '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$',
     password VARCHAR NOT NULL,
-    dni CHAR(9) NOT NULL CHECK
+    dni CHAR(9) NOT NULL CONSTRAINT dni_valido CHECK
         REGEXP '^[0-9]{8}[A-Z]$',
 );
 
@@ -30,7 +30,7 @@ CREATE TABLE administradores (
 
 CREATE TABLE encargados (
     usuario_id INT PRIMARY KEY,
-    telefono_corporativo CHAR(9) CHECK
+    telefono_corporativo CHAR(9) CONSTRAINT telefono_valido HECK
         REGEXP '^[6789][0-9]{8}$',
     FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
         ON UPDATE CASCADE
@@ -39,7 +39,7 @@ CREATE TABLE encargados (
 
 CREATE TABLE trabajadores (
     usuario_id INT PRIMARY KEY,
-    numero_seguridad_social CHAR(12) NOT NULL CHECK
+    numero_seguridad_social CHAR(12) NOT NULL CONSTRAINT nss_valido CHECK
         REGEXP '^(0[1-9]|[1-4][0-9]|5[0-3]|66)[0-9]{10}$',
     especialidad VARCHAR(255) NOT NULL,
     tipo_pago ENUM ('ADMINISTRACION', 'JORNADA', 'PRODUCCION') NOT NULL,
@@ -71,7 +71,7 @@ CREATE TABLE partes (
 CREATE TABLE equipos (
     id INT PRIMARY KEY AUTO_INCREMENT,
     proyecto_id INT,
-    matricula_vehiculo varchar(7) NOT NULL CHECK
+    matricula_vehiculo varchar(7) NOT NULL CONSTRAINT matricula_valida CHECK
         REGEXP '^[0-9]{4}[BCDFGHJKLMNPQRSTVWXYZ]{3}$',
     FOREIGN KEY (proyecto_id) REFERENCES proyectos(id)
         ON UPDATE CASCADE
