@@ -463,29 +463,93 @@ Encargados(!@usuarioId, telefonoCorporativo)
 Trabajadores(!@usuarioId, numeroSeguridadSocial, especialidad, tipoPago, #numeroSeguridadSocial)
 ```
 
-### 8. Matriz de trazabilidad MC/SQL (opcional):
+### 8. Matriz de trazabilidad MC/SQL
 
-- Restricciones sobre el MC / Elementos del modelo tecnológico (SQL) (Triggers, checks, etc.)
-- Incluir Reglas de negocio — Constraints/Triggers en las matrices de trazabilidad para el entregable 3
+#### 8.1. Trazabilidad: Elementos SQL vs. Entidades del Modelo Conceptual
 
-|       | EntidadX   | AsociaciónX  | RestricciónX  | Entidad2 ...   | 
-|:-------|:-------|:-------|:-------|:-------|
-| TABLA-1 |        |        |        |        |
-| TABLA-2 |        |        |        |        |
-| TABLA-3 |        |        |        |        |
-| TABLA-4 |        |        |        |        |
-| TRIG-1 |        |        |        |        |
-| TRIG-2 | X      | X      |        | X      |
-| TRIG-3 |        | X      |        | X      |
-| TRIG-4 |        |        | X      |        |
-| CONST-1 |        |        |        |        |
-| CONST-2 | X      | X      |        | X      |
-| CONST-3 |        | X      |        | X      |
-| CONST-4 |        |        | X      |        |
+| Elemento SQL | Usuario | Admin. | Encargado | Trabajador | Proyecto | Parte | Equipo | Asoc.Trab.Eq. | Incidencia | DetalleParte | Reg.Auditoria |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **TABLA-1:** `usuarios` | X | | | | | | | | | | |
+| **TABLA-2:** `administradores` | | X | | | | | | | | | |
+| **TABLA-3:** `encargados` | | | X | | | | | | | | |
+| **TABLA-4:** `trabajadores` | | | | X | | | | | | | |
+| **TABLA-5:** `proyectos` | | | | | X | | | | | | |
+| **TABLA-6:** `partes` | | | | | | X | | | | | |
+| **TABLA-7:** `equipos` | | | | | | | X | | | | |
+| **TABLA-8:** `asociaciones_trabajador_equipo` | | | | | | | | X | | | |
+| **TABLA-9:** `incidencias` | | | | | | | | | X | | |
+| **TABLA-10:** `detalles_de_parte` | | | | | | | | | | X | |
+| **TABLA-11:** `registros_auditoria` | | | | | | | | | | | X |
+| **TRIG-1:** `t_lider_unico_por_equipo` | | | | X | | | X | X | | | |
+| **TRIG-2:** `t_proyecto_unico_por_encargado` | | | X | | X | | | | | | |
+| **TRIG-3:** `t_campo_actividades_solo_...` | | | | X | | | | | | X | |
+| **TRIG-4:** `t_solo_una_jornada_laboral_por_dia` | | | | X | | X | | | | X | |
+| **TRIG-5:** `t_crear_registro_auditoria` | | | | | | | | | | X | X |
+| **TRIG-6:** `t_validar_hora_entrada` | | | | | | | | | | X | |
+| **CONST-1:** `CHECK email_valido` | X | | | | | | | | | | |
+| **CONST-2:** `CHECK dni_valido` | X | | | | | | | | | | |
+| **CONST-3:** `CHECK telefono_valido` | | | X | | | | | | | | |
+| **CONST-4:** `CHECK nss_valido` | | | | X | | | | | | | |
+| **CONST-5:** `CHECK matricula_valida` | | | | | | | X | | | | |
+| **CONST-6:** `UNIQUE (email)` | X | | | | | | | | | | |
+| **CONST-7:** `UNIQUE (numero_seguridad_social)` | | | | X | | | | | | | |
+| **CONST-8:** `UNIQUE (proyecto_id, fecha)` | | | | | X | X | | | | | |
+| **CONST-9:** `ENUM tipo_pago` | | | | X | | | | | | | |
+| **CONST-10:** `ENUM estado` | | | | | X | | | | | | |
+| **CONST-11:** `ENUM turno` | | | | | | | | | | X | |
+| **CONST-12:** `FK administradores.usuario_id` | X | X | | | | | | | | | |
+| **CONST-13:** `FK encargados.usuario_id` | X | | X | | | | | | | | |
+| **CONST-14:** `FK trabajadores.usuario_id` | X | | | X | | | | | | | |
+| **CONST-15:** `FK proyectos.encargado_id` | | | X | | X | | | | | | |
+| **CONST-16:** `FK partes.proyecto_id` | | | | | X | X | | | | | |
+| **CONST-17:** `FK equipos.proyecto_id` | | | | | X | | X | | | | |
+| **CONST-18:** `PK/FK asoc_trab_eq (trab_id, eq_id)` | | | | X | | | X | X | | | |
+| **CONST-19:** `FK incidencias.parte_id` | | | | | | X | | | X | | |
+| **CONST-20:** `FK incidencias.trabajador_id` | | | | X | | | | | X | | |
+| **CONST-21:** `FK detalles_de_parte (trab_id, parte_id)` | | | | X | | X | | | | X | |
+| **CONST-22:** `FK registros_auditoria.detalle_id` | | | | | | | | | | X | X |
 
-Se consideran todo tipo de constraints declarativas (aquellas definidas durante el CREATE TABLE).
--- fin entregable 3 --
+#### 8.2. Trazabilidad: Elementos SQL vs. Asociaciones del Modelo Conceptual
 
-## Referencias
+| Elemento SQL | Herencia (`Usuario`) | `lidera` | `trabajaEn` | `formaParteDe` | `perteneceA` (Parte-Proy.) | `asociadaA` | `involucradoEn` | `esRegistradoEn` | `perteneceA` (Aud.-Det.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **TABLA-2:** `administradores` | X | | | | | | | | |
+| **TABLA-3:** `encargados` | X | | | | | | | | |
+| **TABLA-4:** `trabajadores` | X | | | | | | | | |
+| **TABLA-8:** `asociaciones_trabajador_equipo` | | | | X | | | | | |
+| **TABLA-10:** `detalles_de_parte` | | | | | | | | X | |
+| **TRIG-1:** `t_lider_unico_por_equipo` | | | | X | | | | | |
+| **TRIG-2:** `t_proyecto_unico_por_encargado` | | X | | | | | | | |
+| **TRIG-4:** `t_solo_una_jornada_laboral_por_dia` | | | | | | | | X | |
+| **TRIG-5:** `t_crear_registro_auditoria` | | | | | | | | | X |
+| **CONST-12:** `FK administradores.usuario_id` | X | | | | | | | | |
+| **CONST-13:** `FK encargados.usuario_id` | X | | | | | | | | |
+| **CONST-14:** `FK trabajadores.usuario_id` | X | | | | | | | | |
+| **CONST-15:** `FK proyectos.encargado_id` | | X | | | | | | | |
+| **CONST-16:** `FK partes.proyecto_id` | | | | | X | | | | |
+| **CONST-17:** `FK equipos.proyecto_id` | | | X | | | | | | |
+| **CONST-18:** `PK/FK asoc_trab_eq (trab_id, eq_id)` | | | | X | | | | | |
+| **CONST-19:** `FK incidencias.parte_id` | | | | | | X | | | |
+| **CONST-20:** `FK incidencias.trabajador_id` | | | | | | | X | | |
+| **CONST-21:** `FK detalles_de_parte (trab_id, parte_id)` | | | | | | | | X | |
+| **CONST-22:** `FK registros_auditoria.detalle_id` | | | | | | | | | X |
 
+#### 8.3. Trazabilidad: Reglas de Negocio vs. Constraints, Triggers y Procedimientos SQL
 
+| Elemento SQL | R.N.01 | R.N.02 | R.N.03* | R.N.04 | R.N.05 | R.N.06 | R.N.07 | R.N.08 | R.N.09 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **TRIG-1:** `t_lider_unico_por_equipo` | | | | | | | | | X |
+| **TRIG-2:** `t_proyecto_unico_por_encargado` | | | | | | | | X | |
+| **TRIG-3:** `t_campo_actividades_solo_para_usuarios_con_pago_por_produccion` | | | | | X | | | | |
+| **TRIG-4:** `t_solo_una_jornada_laboral_por_dia` | | | | X | | | | | |
+| **TRIG-5:** `t_crear_registro_auditoria` | | X | | | | | | | |
+| **TRIG-6:** `t_validar_hora_entrada` | X | | | | | | | | |
+| **CONST-9:** `ENUM tipo_pago` (`trabajadores`) | | | | | X | | | | |
+| **CONST-10:** `ENUM estado` (`proyectos`) | | | | | | | | X | |
+| **CONST-11:** `ENUM turno` (`detalles_de_parte`) | X | | | | | | | | |
+| **CONST-15:** `FK proyectos.encargado_id` | | | | | | | | X | |
+| **PROC-2:** `fichar_entrada` *(y FUNC-3 `trabajador_asignado_a_proyecto`)* | X | | | | | | X | | |
+| **PROC-4:** `registrar_incidencia` | | | | | | X | | | |
+| **PROC-5:** `corregir_horario_admin` | | X | | | | | | | |
+
+*\*Nota: **R.N.03** (validación de ubicación en un rango de 250 metros) corresponde a una regla de negocio de la capa de aplicación/dispositivo y no se implementa mediante restricciones SQL.*
