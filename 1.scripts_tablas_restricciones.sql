@@ -13,11 +13,15 @@ DROP TABLE IF EXISTS usuarios;
 CREATE TABLE usuarios (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nombre_completo VARCHAR(255) NOT NULL,
-    email VARCHAR(255) NOT NULL UNIQUE CONSTRAINT email_valido CHECK
-        (email REGEXP '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$'),
+    email VARCHAR(255) NOT NULL UNIQUE,
     password VARCHAR(255) NOT NULL,
-    dni CHAR(9) NOT NULL CONSTRAINT dni_valido CHECK
-        (dni REGEXP '^[0-9]{8}[A-Z]$')
+    dni CHAR(9) NOT NULL,
+    CONSTRAINT email_valido CHECK (
+        email REGEXP '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$'
+    ),
+    CONSTRAINT dni_valido CHECK (
+        dni REGEXP '^[0-9]{8}[A-Z]$'
+    )
 );
 
 CREATE TABLE administradores (
@@ -30,8 +34,10 @@ CREATE TABLE administradores (
 
 CREATE TABLE encargados (
     usuario_id INT PRIMARY KEY,
-    telefono_corporativo CHAR(9) NOT NULL CONSTRAINT telefono_valido CHECK
-        (telefono_corporativo REGEXP '^[6789][0-9]{8}$'),
+    telefono_corporativo CHAR(9) NOT NULL,
+	CONSTRAINT telefono_valido CHECK (
+		telefono_corporativo REGEXP '^[6789][0-9]{8}$'
+	),
     FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
         ON UPDATE CASCADE
         ON DELETE CASCADE
@@ -39,10 +45,11 @@ CREATE TABLE encargados (
 
 CREATE TABLE trabajadores (
     usuario_id INT PRIMARY KEY,
-    numero_seguridad_social CHAR(12) NOT NULL UNIQUE CONSTRAINT nss_valido CHECK
-        (numero_seguridad_social REGEXP '^(0[1-9]|[1-4][0-9]|5[0-3]|66)[0-9]{10}$'),
+    numero_seguridad_social CHAR(12) NOT NULL UNIQUE,
     especialidad VARCHAR(255) NOT NULL,
     tipo_pago ENUM ('ADMINISTRACION', 'JORNADA', 'PRODUCCION') NOT NULL,
+    CONSTRAINT nss_valido CHECK
+        (numero_seguridad_social REGEXP '^(0[1-9]|[1-4][0-9]|5[0-3]|66)[0-9]{10}$'),
     FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
         ON UPDATE CASCADE
         ON DELETE CASCADE
@@ -63,16 +70,17 @@ CREATE TABLE partes (
     id INT PRIMARY KEY AUTO_INCREMENT,
     proyecto_id INT NOT NULL,
     fecha DATE NOT NULL,
+    UNIQUE (proyecto_id, fecha),
     FOREIGN KEY (proyecto_id) REFERENCES proyectos(id)
         ON UPDATE CASCADE
         ON DELETE RESTRICT
-    UNIQUE (proyecto_id, fecha)
 );
 
 CREATE TABLE equipos (
     id INT PRIMARY KEY AUTO_INCREMENT,
     proyecto_id INT,
-    matricula_vehiculo varchar(7) NOT NULL CONSTRAINT matricula_valida CHECK
+    matricula_vehiculo varchar(7) NOT NULL,
+	CONSTRAINT matricula_valida CHECK
         (matricula_vehiculo REGEXP '^[0-9]{4}[BCDFGHJKLMNPQRSTVWXYZ]{3}$'),
     FOREIGN KEY (proyecto_id) REFERENCES proyectos(id)
         ON UPDATE CASCADE
@@ -104,7 +112,6 @@ CREATE TABLE incidencias (
     FOREIGN KEY (trabajador_id) REFERENCES trabajadores(usuario_id)
         ON UPDATE CASCADE
         ON DELETE SET NULL
-        
 );
 
 CREATE TABLE detalles_de_parte (
@@ -124,12 +131,12 @@ CREATE TABLE detalles_de_parte (
         ON DELETE RESTRICT
 );
 
-CREATE TABLE registros_auditoria ( -- HAY QUE HACER 80 TRIGGERS PARA ESTO
+CREATE TABLE registros_auditoria (
     id INT PRIMARY KEY AUTO_INCREMENT,
     detalle_de_parte_id INT NOT NULL,
     fecha_ejecucion DATE NOT NULL DEFAULT (CURRENT_DATE()),
     hora_ejecucion TIME NOT NULL DEFAULT (CURRENT_TIME()),
-    clave_modificada VARCHAR(255) NOT NULL, -- Hay que hacer otro trigger para esto con la tabla de Information Schema
+    clave_modificada VARCHAR(255) NOT NULL,
     valor_antiguo LONGTEXT,
     valor_nuevo LONGTEXT,
     FOREIGN KEY (detalle_de_parte_id) REFERENCES detalles_de_parte(id)
