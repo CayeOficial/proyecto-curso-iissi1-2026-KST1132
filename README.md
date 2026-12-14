@@ -387,38 +387,38 @@ Para validar el modelo, se definen los siguientes escenarios de instanciación c
 ## 7. Modelo relacional en 3FN
 
 
-**Proyectos**(id, encargadoId, nombre, ubicacion, estado)
-    PK(id)
+**Proyectos**(id, encargadoId, nombre, ubicacion, estado)<br>
+    PK(id)<br>
     FK(encargadoId)/Encargados
 
-**Partes**(id, proyectoId, fecha)
-    PK(id)
-    FK(proyectoId)/Proyectos
+**Partes**(id, proyectoId, fecha)<br>
+    PK(id)<br>
+    FK(proyectoId)/Proyectos<br>
     AK(proyectoId, fecha)
 
-**DetallesDeParte**(id, trabajadorId, parteId, turno, horaEntrada, horaSalida, actividadesRealizadas, notas)
-    PK(id)
-    FK(trabajadorId)/Trabajadores
-    FK(parteId)/Partes
+**DetallesDeParte**(id, trabajadorId, parteId, turno, horaEntrada, horaSalida, actividadesRealizadas, notas)<br>
+    PK(id)<br>
+    FK(trabajadorId)/Trabajadores<br>
+    FK(parteId)/Partes<br>
     AK(trabajadorId, parteId)
 
-**RegistrosAuditorias**(id, detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo)
-    PK(id)
+**RegistrosAuditorias**(id, detalleDeParteId, fechaEjecucion, horaEjecucion, claveModificada, valorAntiguo, valorNuevo)<br>
+    PK(id)<br>
     FK(detalleDeParteId)/DetallesDeParte
 
-**Equipos**(id, proyectoId, matriculaVehiculo)
-    PK(id)
+**Equipos**(id, proyectoId, matriculaVehiculo)<br>
+    PK(id)<br>
     FK(proyectoId)/Proyectos
 
-**AsociacionesTrabajadorEquipo**(id, trabajadorId, equipoId, esLider)
-    PK(id)
-    FK(trabajadorId)/Trabajadores
-    FK(equipoId)/Equipos
+**AsociacionesTrabajadorEquipo**(id, trabajadorId, equipoId, esLider)<br>
+    PK(id)<br>
+    FK(trabajadorId)/Trabajadores<br>
+    FK(equipoId)/Equipos<br>
     AK(trabajadorId,equipoId)
 
-**Incidencias**(id, parteId, trabajadorId, hora, descripcion)
-    PK(id)
-    FK(parteId)/Partes
+**Incidencias**(id, parteId, trabajadorId, hora, descripcion)<br>
+    PK(id)<br>
+    FK(parteId)/Partes<br>
     FK(trabajadorId)/Trabajadores
 
 En otra forma:
@@ -438,21 +438,21 @@ Incidencias(!id, @parteId, @trabajadorId, hora, descripcion)
 
 Para realizar la transformación de jerarquías hemos creado una relación para cada clase de la jerarquía, es decir, contaremos con cuatro relaciones, una para la entidad padre y una por cada una de las entidades hijas. Esto nos permite eliminar valores nulos (NULL) en las columnas, ya que la mayoría de usuarios del sistema son Trabajadores. Al separarlos en tablas propias, los atributos exclusivos solo existen en las filas que realmente los usan, manteniendo la integridad y limpieza de los datos sin columnas vacías para el resto de usuarios. Si más adelante se incorpora un nuevo rol con atributos propios, basta con crear una nueva tabla referenciando a Usuarios(id) sin modificar la estructura de las tablas existentes.
 
-**Usuarios**(id, nombreCompleto, correo, password, dni)
-    PK(id)
+**Usuarios**(id, nombreCompleto, correo, password, dni)<br>
+    PK(id)<br>
     AK(correo)
 
-**Administradores**(usuarioId, departamento)
-    PK(usuarioId)
+**Administradores**(usuarioId, departamento)<br>
+    PK(usuarioId)<br>
     FK(usuarioId)/Usuarios
 
-**Encargados**(usuarioId, telefonoCorporativo)
-    PK(usuarioId)
+**Encargados**(usuarioId, telefonoCorporativo)<br>
+    PK(usuarioId)<br>
     FK(usuarioId)/Usuarios
 
-**Trabajadores**(usuarioId, numeroSeguridadSocial, especialidad, tipoPago)
-    PK(usuarioId)
-    FK(usuarioId)/Usuarios
+**Trabajadores**(usuarioId, numeroSeguridadSocial, especialidad, tipoPago)<br>
+    PK(usuarioId)<br>
+    FK(usuarioId)/Usuarios<br>
     AK(numeroSeguridadSocial)
 
 En otra forma:
